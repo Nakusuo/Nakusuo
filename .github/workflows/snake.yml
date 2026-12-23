@@ -1,12 +1,9 @@
 name: snake
 
+# Desactivado: el README ya no muestra la serpiente de commits.
+# Se conserva el workflow para poder relanzarlo a mano desde Actions.
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 jobs:
   generate:
