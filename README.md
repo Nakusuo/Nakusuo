@@ -203,7 +203,13 @@ Illustrator, Krita, Blender y After Effects.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Últimos movimientos
+## Actividad
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="Contribuciones del último año"/>
+</div>
+
+**Últimos movimientos**
 
 <!--START_SECTION:activity-->
 1. 🚀 Published release [v0.10.0 · Verificación del correo y dos pasos por correo](https://github.com/Nakusuo/huecko-frontend/releases/tag/v0.10.0) in [Nakusuo/huecko-frontend](https://github.com/Nakusuo/huecko-frontend)
