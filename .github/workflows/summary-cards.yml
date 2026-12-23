@@ -1,8 +1,8 @@
 name: tarjetas-metricas
 
+# Desactivado: el README ya no muestra las tarjetas de metricas.
+# Se conserva el workflow para poder relanzarlo a mano desde Actions.
 on:
-  schedule:
-    - cron: "0 5 * * *"
   workflow_dispatch:
 
 jobs:
