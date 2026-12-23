@@ -1,14 +1,9 @@
 name: reproduciendo
 
+# Desactivado: el README ya no muestra el casete "reproduciendo".
+# Se conserva el workflow para poder relanzarlo a mano desde Actions.
 on:
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - scripts/now_playing.py
-      - .github/workflows/now-playing.yml
 
 concurrency:
   group: now-playing
