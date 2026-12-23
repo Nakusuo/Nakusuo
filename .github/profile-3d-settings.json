@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-customize.svg",
+  "backgroundColor": "#15171A",
+  "foregroundColor": "#C9C2B0",
+  "strongColor": "#A9856B",
+  "weakColor": "#6F776A",
+  "radarColor": "#9B4A55",
+  "growingAnimation": true,
+  "contribColors": ["#2C322C", "#42553A", "#5A7049", "#7A8F5C", "#8FA36B"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repos",
+    "review": "Revisiones",
+    "pullreq": "Pull requests",
+    "issue": "Issues",
+    "contrib": "contribuciones"
+  }
+}
